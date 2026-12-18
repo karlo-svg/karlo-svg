@@ -19,10 +19,10 @@ All case studies: [karlo-svg/portfolio](https://github.com/karlo-svg/portfolio)
 
 ## Open tools
 
-- [one-pager-template](https://github.com/phageco/one-pager-template): HTML/CSS layout and a build script that renders print-ready PDFs and flags overflow
-- [attendee-matcher](https://github.com/phageco/attendee-matcher): matches a conference attendee list to an existing contact file by name and company
-- [industry-tagger](https://github.com/phageco/industry-tagger): tags organizations as health system, pharma, payer, vendor and more
-- [walkthrough-kit](https://github.com/karlo-svg/walkthrough-kit): a tap-through test script where testers mark each step Works, Confusing, Broken or Skipped
+- `one-pager-template` (coming soon): HTML/CSS layout and a build script that renders print-ready PDFs and flags overflow
+- `attendee-matcher` (coming soon): matches a conference attendee list to an existing contact file by name and company
+- `industry-tagger` (coming soon): tags organizations as health system, pharma, payer, vendor and more
+- `walkthrough-kit` (coming soon): a tap-through test script where testers mark each step Works, Confusing, Broken or Skipped
 
 ## Background
 
