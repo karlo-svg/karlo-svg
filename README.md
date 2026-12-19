@@ -17,13 +17,6 @@ Today I lead [PHAGE Corporation](https://phageco.com) and its Datum Atlas practi
 
 All case studies: [karlo-svg/portfolio](https://github.com/karlo-svg/portfolio)
 
-## Open tools
-
-- `one-pager-template` (coming soon): HTML/CSS layout and a build script that renders print-ready PDFs and flags overflow
-- `attendee-matcher` (coming soon): matches a conference attendee list to an existing contact file by name and company
-- `industry-tagger` (coming soon): tags organizations as health system, pharma, payer, vendor and more
-- `walkthrough-kit` (coming soon): a tap-through test script where testers mark each step Works, Confusing, Broken or Skipped
-
 ## Background
 
 Clinical genetics · diagnostics commercialization · real world data and evidence · health system technology evaluation · life sciences business development
